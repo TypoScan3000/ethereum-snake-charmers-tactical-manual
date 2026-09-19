@@ -31,7 +31,7 @@ def get_active_things(all_things):
 Note that we needed to call `thing.is_active()`.  The nefarious part of this is
 that the first code will not throw any errors, but will just return the
 entirety of the original data set.  This is due to the python semantics that
-function objects evalute truthy.
+function objects evaluate truthy.
 
 For this reason, when implementing methods like this, we prefer to make them
 `@property` methods.

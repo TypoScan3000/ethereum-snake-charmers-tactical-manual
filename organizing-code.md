@@ -24,7 +24,7 @@ See: https://github.com/pytest-dev/pytest-asyncio/issues/124
 
 Currently `pytest-asyncio` doesn't play nicely with `trio`.  If you need to
 have a test suite that uses both of these it is best to separate them at the
-top level using separate directorie `./tests-trio` and `./tests-asyncio`.
+top level using separate directories `./tests-trio` and `./tests-asyncio`.
 
 ## Non-public utility functions
 

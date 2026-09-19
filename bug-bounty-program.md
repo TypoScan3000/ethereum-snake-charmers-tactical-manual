@@ -13,7 +13,7 @@ Make sure you have understood the parameters of the request before diving in.
 request will be integrated.
 
 - Some issues may prove to be bigger projects than estimated when the bounty was set. Feel free to make
-a case to either increase the bounty or reduce the scope of the request. It is up to a the core team whether an
+a case to either increase the bounty or reduce the scope of the request. It is up to the core team whether an
 adjustment will be made.
 
 - The bounty value is set assuming a claimee who is familiar with the code base. In other words, a first time

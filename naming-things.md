@@ -49,7 +49,7 @@ for user in users:
 
 
 For longer names, avoid using plural names that only differ by one letter since
-they often much 
+they are often much 
 
 ```python
 for lockfile_path in lockfile_paths:
@@ -130,7 +130,7 @@ do).
   - Typically used for `classmethod` implementations which act as convenience wrappers around instantiating an object from some other data type when we want to avoid coupling the objects `__init__` with that other data type.
 
 - `validate_`:
-  - A method that either returns `None` or raise an exception if something is wrong.
+  - A method that either returns `None` or raises an exception if something is wrong.
 
 
 ## General comments on naming

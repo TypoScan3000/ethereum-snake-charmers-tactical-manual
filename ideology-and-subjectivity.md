@@ -29,7 +29,7 @@ can be broken down into iterative smaller changes.
 
 It is ok to develop a large feature branch with broad sweeping API changes, but
 it will need to be broken down into smaller pieces that maintain backwards
-compatability in order to be merged.
+compatibility in order to be merged.
 
 
 ## Community Support
@@ -82,8 +82,8 @@ vs
 
 > This variable name is imprecise.
 
-The later is closer to a statement of *fact* where as the former is a
+The latter is closer to a statement of *fact* whereas the former is a
 subjective opinion.  The discussion sparked by the first will likely end up
 being an argument about two differing opinions, where-as we can have an
-objective discussion about the later since it captures a more
+objective discussion about the latter since it captures a more
 objective/debatable issue.
